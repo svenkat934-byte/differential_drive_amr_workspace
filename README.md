@@ -12,7 +12,7 @@ https://github.com/svenkat934-byte/differential_drive_amr_workspace
 **Robot Description:** URDF / Xacro  
 **Control Framework:** ROS 2 Control  
 **Navigation Framework:** Nav2  
-**Programming Languages:** C++, Python, XML, YAML, JavaScript, HTML and CSS
+**Programming Languages:** Python, XML, YAML, JavaScript, HTML and CSS
 
 ---
 
